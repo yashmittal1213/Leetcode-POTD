@@ -23,6 +23,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1140-stone-game-ii](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1140-stone-game-ii/) | Medium |
 | [1510-stone-game-iv](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1510-stone-game-iv/) | Hard |
 | [1563-stone-game-v](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1563-stone-game-v/) | Hard |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 | [2029-stone-game-ix](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2029-stone-game-ix/) | Medium |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3345-smallest-divisible-digit-product-i](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
@@ -81,6 +82,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1140-stone-game-ii](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1140-stone-game-ii/) | Medium |
 | [1510-stone-game-iv](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1510-stone-game-iv/) | Hard |
 | [1563-stone-game-v](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1563-stone-game-v/) | Hard |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
@@ -114,6 +116,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1140-stone-game-ii](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1140-stone-game-ii/) | Medium |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/3904-smallest-stable-index-ii/) | Medium |
 ## Game Theory
@@ -182,6 +185,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 ## Union-Find
 | Problem Name | Difficulty |
