@@ -26,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0836-rectangle-overlap/) | Easy |
 | [1140-stone-game-ii](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1140-stone-game-ii/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
@@ -127,6 +128,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0001-two-sum/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1140-stone-game-ii](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1140-stone-game-ii/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1386-cinema-seat-allocation/) | Medium |
@@ -216,6 +218,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
