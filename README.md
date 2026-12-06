@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -27,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2076-process-restricted-friend-requests/) | Hard |
+| [2097-valid-arrangement-of-pairs](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Math
@@ -179,6 +181,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1882-process-tasks-using-servers](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [2029-stone-game-ix](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2029-stone-game-ix/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2097-valid-arrangement-of-pairs](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -478,4 +481,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Eulerian Circuit
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Eulerian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Semi-Eulerian Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 <!---LeetCode Topics End-->
