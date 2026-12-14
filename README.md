@@ -158,6 +158,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
@@ -188,6 +189,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1882-process-tasks-using-servers](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [2029-stone-game-ix](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2029-stone-game-ix/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2256-minimum-average-difference/) | Medium |
@@ -417,6 +419,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1254-number-of-closed-islands](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/3665-twisted-mirror-path-count/) | Medium |
