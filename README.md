@@ -82,6 +82,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0020-valid-parentheses/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0115-distinct-subsequences](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0115-distinct-subsequences/) | Hard |
@@ -185,6 +186,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0001-two-sum/) | Easy |
+| [0014-longest-common-prefix](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0014-longest-common-prefix/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1140-stone-game-ii](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/1140-stone-game-ii/) | Medium |
@@ -542,4 +544,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/yashmittal1213/Leetcode-POTD/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
